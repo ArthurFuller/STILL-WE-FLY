@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: f312b27d41cc33e49be9fe82edaba58a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc18717bc53ea9469a98de12a716de5
+      internalID: -706728132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_78
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b87d201dac6615242a0d996a7ed1356c
+      internalID: 1794408992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_79
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81835f8ecdf32f149a84af0373e5d69b
+      internalID: -1518408786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_80
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a651744f441d3574faf1ef27dfa79645
+      internalID: 1310718768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_81
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4ea18758c53e014ba48050d7c633af5
+      internalID: -2058219666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_82
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a884e570c20077445892ce1b0afe7e8c
+      internalID: -654437225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_83
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72ce2cacdaa02374d908a77bde8fb099
+      internalID: 775798794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_84
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba437ec23b881cc4e9eab5566bbad8b6
+      internalID: 563271548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_85
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cf470983a2cec84db2e9178846bba49
+      internalID: 920750018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_86
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f39d343da7857468ca03cca40eb4db
+      internalID: 806257987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 06_87
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36c53adc614470447bd018c01a1938a9
+      internalID: -1265101373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Free Smoke Fx  Pixel 06_0: 320055340
+      Free Smoke Fx  Pixel 06_1: -1953678587
+      Free Smoke Fx  Pixel 06_10: -240203145
+      Free Smoke Fx  Pixel 06_100: -310286081
+      Free Smoke Fx  Pixel 06_101: 52973812
+      Free Smoke Fx  Pixel 06_102: 778984023
+      Free Smoke Fx  Pixel 06_103: -1487223779
+      Free Smoke Fx  Pixel 06_104: 711890062
+      Free Smoke Fx  Pixel 06_105: 325621890
+      Free Smoke Fx  Pixel 06_106: 465079225
+      Free Smoke Fx  Pixel 06_107: -1827161247
+      Free Smoke Fx  Pixel 06_108: 1664953543
+      Free Smoke Fx  Pixel 06_109: -315757558
+      Free Smoke Fx  Pixel 06_11: -767102378
+      Free Smoke Fx  Pixel 06_110: 548351858
+      Free Smoke Fx  Pixel 06_111: -432130858
+      Free Smoke Fx  Pixel 06_112: -1446298848
+      Free Smoke Fx  Pixel 06_113: 799972290
+      Free Smoke Fx  Pixel 06_114: -78886784
+      Free Smoke Fx  Pixel 06_115: -1735126383
+      Free Smoke Fx  Pixel 06_116: 255401799
+      Free Smoke Fx  Pixel 06_117: 269934483
+      Free Smoke Fx  Pixel 06_118: -54765116
+      Free Smoke Fx  Pixel 06_119: 155054777
+      Free Smoke Fx  Pixel 06_12: -884899546
+      Free Smoke Fx  Pixel 06_120: 595824359
+      Free Smoke Fx  Pixel 06_121: -2062555699
+      Free Smoke Fx  Pixel 06_122: -312649183
+      Free Smoke Fx  Pixel 06_123: -480247591
+      Free Smoke Fx  Pixel 06_124: 123751438
+      Free Smoke Fx  Pixel 06_125: -468799019
+      Free Smoke Fx  Pixel 06_126: 186730284
+      Free Smoke Fx  Pixel 06_127: 1523325412
+      Free Smoke Fx  Pixel 06_128: 322332970
+      Free Smoke Fx  Pixel 06_129: -1324094150
+      Free Smoke Fx  Pixel 06_13: -1643913897
+      Free Smoke Fx  Pixel 06_130: 1533586384
+      Free Smoke Fx  Pixel 06_131: -1291359921
+      Free Smoke Fx  Pixel 06_132: 653743628
+      Free Smoke Fx  Pixel 06_133: 347542760
+      Free Smoke Fx  Pixel 06_134: 842707312
+      Free Smoke Fx  Pixel 06_135: 1702183203
+      Free Smoke Fx  Pixel 06_136: 1881205088
+      Free Smoke Fx  Pixel 06_137: -190251911
+      Free Smoke Fx  Pixel 06_138: -816393714
+      Free Smoke Fx  Pixel 06_139: 298936711
+      Free Smoke Fx  Pixel 06_14: -1758394538
+      Free Smoke Fx  Pixel 06_140: -1832699542
+      Free Smoke Fx  Pixel 06_141: 1271135760
+      Free Smoke Fx  Pixel 06_142: -1246963599
+      Free Smoke Fx  Pixel 06_143: -1818259946
+      Free Smoke Fx  Pixel 06_144: 1609981322
+      Free Smoke Fx  Pixel 06_145: -275216181
+      Free Smoke Fx  Pixel 06_146: -2019602587
+      Free Smoke Fx  Pixel 06_147: 597907481
+      Free Smoke Fx  Pixel 06_148: -1424248374
+      Free Smoke Fx  Pixel 06_149: 1268817951
+      Free Smoke Fx  Pixel 06_15: 501770577
+      Free Smoke Fx  Pixel 06_150: 1872429382
+      Free Smoke Fx  Pixel 06_151: -1426976087
+      Free Smoke Fx  Pixel 06_152: 1712313648
+      Free Smoke Fx  Pixel 06_153: -1423313717
+      Free Smoke Fx  Pixel 06_154: -1120758638
+      Free Smoke Fx  Pixel 06_155: 1636022856
+      Free Smoke Fx  Pixel 06_156: -1286747434
+      Free Smoke Fx  Pixel 06_157: 941158663
+      Free Smoke Fx  Pixel 06_158: -1516351334
+      Free Smoke Fx  Pixel 06_159: -1800846877
+      Free Smoke Fx  Pixel 06_16: -673394182
+      Free Smoke Fx  Pixel 06_160: -522076022
+      Free Smoke Fx  Pixel 06_161: 252696954
+      Free Smoke Fx  Pixel 06_162: 1041754049
+      Free Smoke Fx  Pixel 06_163: 911025269
+      Free Smoke Fx  Pixel 06_164: 227159492
+      Free Smoke Fx  Pixel 06_165: -622503673
+      Free Smoke Fx  Pixel 06_166: 1225518489
+      Free Smoke Fx  Pixel 06_167: -417722451
+      Free Smoke Fx  Pixel 06_168: 1355620557
+      Free Smoke Fx  Pixel 06_169: 544389367
+      Free Smoke Fx  Pixel 06_17: -1200330660
+      Free Smoke Fx  Pixel 06_170: -361834286
+      Free Smoke Fx  Pixel 06_171: 2039116627
+      Free Smoke Fx  Pixel 06_172: 1720003362
+      Free Smoke Fx  Pixel 06_173: 2517649
+      Free Smoke Fx  Pixel 06_174: 342693748
+      Free Smoke Fx  Pixel 06_175: -6367843
+      Free Smoke Fx  Pixel 06_176: 1421155028
+      Free Smoke Fx  Pixel 06_177: 1312897894
+      Free Smoke Fx  Pixel 06_178: 2024139907
+      Free Smoke Fx  Pixel 06_179: -1052449585
+      Free Smoke Fx  Pixel 06_18: 2073757440
+      Free Smoke Fx  Pixel 06_180: -1536409361
+      Free Smoke Fx  Pixel 06_181: -1855224159
+      Free Smoke Fx  Pixel 06_182: 1769399559
+      Free Smoke Fx  Pixel 06_183: -24183691
+      Free Smoke Fx  Pixel 06_184: -252661939
+      Free Smoke Fx  Pixel 06_185: -1776278778
+      Free Smoke Fx  Pixel 06_186: -1915887754
+      Free Smoke Fx  Pixel 06_187: -1713720983
+      Free Smoke Fx  Pixel 06_188: 1157452545
+      Free Smoke Fx  Pixel 06_189: 156847963
+      Free Smoke Fx  Pixel 06_19: -621379713
+      Free Smoke Fx  Pixel 06_190: 921677292
+      Free Smoke Fx  Pixel 06_191: -105202130
+      Free Smoke Fx  Pixel 06_192: -2116305925
+      Free Smoke Fx  Pixel 06_193: -1907081354
+      Free Smoke Fx  Pixel 06_194: 1464836551
+      Free Smoke Fx  Pixel 06_195: 1241864270
+      Free Smoke Fx  Pixel 06_196: -68617341
+      Free Smoke Fx  Pixel 06_197: 960080830
+      Free Smoke Fx  Pixel 06_198: 367866037
+      Free Smoke Fx  Pixel 06_199: 1070272582
+      Free Smoke Fx  Pixel 06_2: 261432396
+      Free Smoke Fx  Pixel 06_20: -1736673519
+      Free Smoke Fx  Pixel 06_200: -1285956017
+      Free Smoke Fx  Pixel 06_201: -797409656
+      Free Smoke Fx  Pixel 06_202: -337009366
+      Free Smoke Fx  Pixel 06_203: 757996388
+      Free Smoke Fx  Pixel 06_204: 1545672158
+      Free Smoke Fx  Pixel 06_205: 807753733
+      Free Smoke Fx  Pixel 06_206: -1777941215
+      Free Smoke Fx  Pixel 06_207: -827119703
+      Free Smoke Fx  Pixel 06_208: 564050317
+      Free Smoke Fx  Pixel 06_209: -491025623
+      Free Smoke Fx  Pixel 06_21: -1776101515
+      Free Smoke Fx  Pixel 06_210: -1446307819
+      Free Smoke Fx  Pixel 06_211: 1800932030
+      Free Smoke Fx  Pixel 06_212: 488570821
+      Free Smoke Fx  Pixel 06_213: 467444351
+      Free Smoke Fx  Pixel 06_214: -1514792300
+      Free Smoke Fx  Pixel 06_215: 850176022
+      Free Smoke Fx  Pixel 06_216: 1717135428
+      Free Smoke Fx  Pixel 06_217: 1734428305
+      Free Smoke Fx  Pixel 06_218: -1170664066
+      Free Smoke Fx  Pixel 06_219: 180047514
+      Free Smoke Fx  Pixel 06_22: 1853750764
+      Free Smoke Fx  Pixel 06_220: -1206679185
+      Free Smoke Fx  Pixel 06_221: 647230609
+      Free Smoke Fx  Pixel 06_222: -2088188370
+      Free Smoke Fx  Pixel 06_223: -1184085534
+      Free Smoke Fx  Pixel 06_224: -1976008129
+      Free Smoke Fx  Pixel 06_225: -884453493
+      Free Smoke Fx  Pixel 06_226: -1608077148
+      Free Smoke Fx  Pixel 06_227: -373000827
+      Free Smoke Fx  Pixel 06_228: -2065941068
+      Free Smoke Fx  Pixel 06_229: 53858856
+      Free Smoke Fx  Pixel 06_23: -560836945
+      Free Smoke Fx  Pixel 06_230: 614757346
+      Free Smoke Fx  Pixel 06_231: 1910620482
+      Free Smoke Fx  Pixel 06_232: -841739966
+      Free Smoke Fx  Pixel 06_233: -1536704098
+      Free Smoke Fx  Pixel 06_234: 1796904680
+      Free Smoke Fx  Pixel 06_235: 112959241
+      Free Smoke Fx  Pixel 06_236: -1627765635
+      Free Smoke Fx  Pixel 06_237: 809890522
+      Free Smoke Fx  Pixel 06_238: -1202554323
+      Free Smoke Fx  Pixel 06_239: 1604924377
+      Free Smoke Fx  Pixel 06_24: 264258230
+      Free Smoke Fx  Pixel 06_240: 2003870207
+      Free Smoke Fx  Pixel 06_241: -1349380400
+      Free Smoke Fx  Pixel 06_242: 1925273246
+      Free Smoke Fx  Pixel 06_243: -632418172
+      Free Smoke Fx  Pixel 06_244: 1034583221
+      Free Smoke Fx  Pixel 06_245: -2035324637
+      Free Smoke Fx  Pixel 06_246: 1657389875
+      Free Smoke Fx  Pixel 06_247: -458624082
+      Free Smoke Fx  Pixel 06_248: 23522206
+      Free Smoke Fx  Pixel 06_249: -2115901607
+      Free Smoke Fx  Pixel 06_25: 478388227
+      Free Smoke Fx  Pixel 06_250: -600757007
+      Free Smoke Fx  Pixel 06_251: -1492590514
+      Free Smoke Fx  Pixel 06_252: -1823144179
+      Free Smoke Fx  Pixel 06_26: 782647095
+      Free Smoke Fx  Pixel 06_27: 514243841
+      Free Smoke Fx  Pixel 06_28: -343842831
+      Free Smoke Fx  Pixel 06_29: 1192561304
+      Free Smoke Fx  Pixel 06_3: -1086849756
+      Free Smoke Fx  Pixel 06_30: -2122755020
+      Free Smoke Fx  Pixel 06_31: 1060796593
+      Free Smoke Fx  Pixel 06_32: 642091997
+      Free Smoke Fx  Pixel 06_33: -2114692950
+      Free Smoke Fx  Pixel 06_34: 1273808294
+      Free Smoke Fx  Pixel 06_35: 1092598929
+      Free Smoke Fx  Pixel 06_36: 1288099422
+      Free Smoke Fx  Pixel 06_37: -2010680669
+      Free Smoke Fx  Pixel 06_38: 1295888908
+      Free Smoke Fx  Pixel 06_39: 377228902
+      Free Smoke Fx  Pixel 06_4: -433344018
+      Free Smoke Fx  Pixel 06_40: -871097852
+      Free Smoke Fx  Pixel 06_41: -1243877621
+      Free Smoke Fx  Pixel 06_42: -390976213
+      Free Smoke Fx  Pixel 06_43: -786353528
+      Free Smoke Fx  Pixel 06_44: 1162614171
+      Free Smoke Fx  Pixel 06_45: 291935357
+      Free Smoke Fx  Pixel 06_46: 558829329
+      Free Smoke Fx  Pixel 06_47: 1271194225
+      Free Smoke Fx  Pixel 06_48: -673074975
+      Free Smoke Fx  Pixel 06_49: 1110924895
+      Free Smoke Fx  Pixel 06_5: -2021120676
+      Free Smoke Fx  Pixel 06_50: -1859984550
+      Free Smoke Fx  Pixel 06_51: -770640622
+      Free Smoke Fx  Pixel 06_52: -1462814879
+      Free Smoke Fx  Pixel 06_53: 178091007
+      Free Smoke Fx  Pixel 06_54: 318855822
+      Free Smoke Fx  Pixel 06_55: -599792367
+      Free Smoke Fx  Pixel 06_56: -1628970417
+      Free Smoke Fx  Pixel 06_57: -647547094
+      Free Smoke Fx  Pixel 06_58: -1556626050
+      Free Smoke Fx  Pixel 06_59: -362128476
+      Free Smoke Fx  Pixel 06_6: -1401977892
+      Free Smoke Fx  Pixel 06_60: 77357235
+      Free Smoke Fx  Pixel 06_61: 937063519
+      Free Smoke Fx  Pixel 06_62: -468273228
+      Free Smoke Fx  Pixel 06_63: -975869805
+      Free Smoke Fx  Pixel 06_64: -557906042
+      Free Smoke Fx  Pixel 06_65: -1420644755
+      Free Smoke Fx  Pixel 06_66: -129770255
+      Free Smoke Fx  Pixel 06_67: -319200953
+      Free Smoke Fx  Pixel 06_68: 1794851056
+      Free Smoke Fx  Pixel 06_69: 1280469186
+      Free Smoke Fx  Pixel 06_7: -1890481558
+      Free Smoke Fx  Pixel 06_70: -1454534966
+      Free Smoke Fx  Pixel 06_71: 309038196
+      Free Smoke Fx  Pixel 06_72: 1691115260
+      Free Smoke Fx  Pixel 06_73: -8015409
+      Free Smoke Fx  Pixel 06_74: -2068459295
+      Free Smoke Fx  Pixel 06_75: 434876557
+      Free Smoke Fx  Pixel 06_76: -1900060498
+      Free Smoke Fx  Pixel 06_77: -706728132
+      Free Smoke Fx  Pixel 06_78: 1794408992
+      Free Smoke Fx  Pixel 06_79: -1518408786
+      Free Smoke Fx  Pixel 06_8: -1216755271
+      Free Smoke Fx  Pixel 06_80: 1310718768
+      Free Smoke Fx  Pixel 06_81: -2058219666
+      Free Smoke Fx  Pixel 06_82: -654437225
+      Free Smoke Fx  Pixel 06_83: 775798794
+      Free Smoke Fx  Pixel 06_84: 563271548
+      Free Smoke Fx  Pixel 06_85: 920750018
+      Free Smoke Fx  Pixel 06_86: 806257987
+      Free Smoke Fx  Pixel 06_87: -1265101373
+      Free Smoke Fx  Pixel 06_88: 125357403
+      Free Smoke Fx  Pixel 06_89: -1793041416
+      Free Smoke Fx  Pixel 06_9: -2081778373
+      Free Smoke Fx  Pixel 06_90: 1741905028
+      Free Smoke Fx  Pixel 06_91: -2054483150
+      Free Smoke Fx  Pixel 06_92: -1590028597
+      Free Smoke Fx  Pixel 06_93: -329719908
+      Free Smoke Fx  Pixel 06_94: -1137050772
+      Free Smoke Fx  Pixel 06_95: 1655478802
+      Free Smoke Fx  Pixel 06_96: -1456098736
+      Free Smoke Fx  Pixel 06_97: 1753589621
+      Free Smoke Fx  Pixel 06_98: 1123616246
+      Free Smoke Fx  Pixel 06_99: 1946394778
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
